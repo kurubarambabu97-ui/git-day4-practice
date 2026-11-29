@@ -1,1 +1,3 @@
 Hello Learning Git pull and fetch
+Testing Git Reset
+Testing Git Revert
